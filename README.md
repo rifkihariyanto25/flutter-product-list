@@ -1,6 +1,6 @@
 # Flutter Product List
 
-A Flutter app that shows product names and prices from a Laravel REST API. It is paired with [laravel_tugastigabelas](https://github.com/rifkihariyanto25/laravel_tugastigabelas).
+A Flutter app that shows product names and prices from a Laravel REST API. It is paired with [laravel-product-api](https://github.com/rifkihariyanto25/laravel-product-api).
 
 ## Features
 
@@ -19,8 +19,8 @@ Prerequisites: Flutter with Dart SDK 3.7 or later, and a running Laravel backend
 Change the API address in the `fetchProduct` function in `lib/main.dart` to match your backend.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/flutter_tugastigabelas.git
-cd flutter_tugastigabelas
+git clone https://github.com/rifkihariyanto25/flutter-product-list.git
+cd flutter-product-list
 flutter pub get
 flutter run
 ```
