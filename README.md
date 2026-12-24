@@ -1,22 +1,22 @@
-# Daftar Produk Flutter
+# Flutter Product List
 
-Aplikasi Flutter yang menampilkan nama dan harga produk dari REST API Laravel. Proyek ini berpasangan dengan [laravel_tugastigabelas](https://github.com/rifkihariyanto25/laravel_tugastigabelas).
+A Flutter app that shows product names and prices from a Laravel REST API. It is paired with [laravel_tugastigabelas](https://github.com/rifkihariyanto25/laravel_tugastigabelas).
 
-## Fitur
+## Features
 
-- Pengambilan data produk melalui HTTP
-- Indikator pemuatan dan pesan saat data kosong
+- Fetches product data over HTTP
+- Loading indicator and an empty-data message
 
-## Teknologi
+## Tech Stack
 
 - Flutter (Dart SDK 3.7)
 - `http`
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: Flutter dengan Dart SDK 3.7 atau lebih baru, serta backend Laravel yang sedang berjalan.
+Prerequisites: Flutter with Dart SDK 3.7 or later, and a running Laravel backend.
 
-Ubah alamat API pada fungsi `fetchProduct` di `lib/main.dart` sesuai alamat backend.
+Change the API address in the `fetchProduct` function in `lib/main.dart` to match your backend.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/flutter_tugastigabelas.git
@@ -25,6 +25,6 @@ flutter pub get
 flutter run
 ```
 
-## Catatan
+## Notes
 
-- Aplikasi membaca daftar produk dari kunci `list`, sedangkan backend saat ini mengirimnya dalam kunci `data`. Samakan kedua kunci tersebut agar data tampil.
+- The app reads the product list from the `list` key, while the backend currently sends it under `data`. Make the two keys match for the data to appear.
